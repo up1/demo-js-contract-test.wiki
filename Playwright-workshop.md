@@ -52,5 +52,7 @@ test('has title', async ({ page }) => {
 
 ## 4. Run test
 ```
-$
+$npx playwright test
 ```
+
+## 5. Add code coverage in test
